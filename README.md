@@ -105,6 +105,30 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Delphi Agentic Access](https://apis.io/agentic-access/delphi/delphi-agentic-access/)
 
+#### JSON Schema (13)
+
+The data models the API reads and writes.
+
+- [Chunk](https://apis.io/schemas/delphi/delphi-chunk/)
+- [Clone](https://apis.io/schemas/delphi/delphi-clone/)
+- [Content](https://apis.io/schemas/delphi/delphi-content/)
+- [ConversationCreated](https://apis.io/schemas/delphi/delphi-conversation-created/)
+- [ConversationSummary](https://apis.io/schemas/delphi/delphi-conversation-summary/)
+- [InfoType](https://apis.io/schemas/delphi/delphi-info-type/)
+- [Message](https://apis.io/schemas/delphi/delphi-message/)
+- [Question](https://apis.io/schemas/delphi/delphi-question/)
+- [Tag](https://apis.io/schemas/delphi/delphi-tag/)
+- [TagMutation](https://apis.io/schemas/delphi/delphi-tag-mutation/)
+- [Usage](https://apis.io/schemas/delphi/delphi-usage/)
+- [User](https://apis.io/schemas/delphi/delphi-user/)
+- [UserInfoItem](https://apis.io/schemas/delphi/delphi-user-info-item/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Delphi Context](https://apis.io/jsonld/delphi/delphi-context/)
+
 #### Collections (8)
 
 Postman and Open Collection request collections.
@@ -124,6 +148,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Delphi Overlay](https://apis.io/overlays/delphi/delphi-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Delphi API Rules](https://apis.io/rules/delphi/delphi-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -131,17 +161,24 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Delphi Authentication](https://apis.io/security/delphi/delphi-authentication/)
 - [Delphi Domain Security](https://apis.io/security/delphi/delphi-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Delphi Plans Pricing](https://apis.io/plans/delphi/delphi-plans-pricing/)
+- [Delphi Price Estimates](https://apis.io/plans/delphi/delphi-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Delphi Finops](https://apis.io/finops/delphi/delphi-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://delphi.ai)
+- [Website](https://www.delphi.co)
 - [Documentation](https://docs.delphi.ai)
 - [Getting started](https://docs.delphi.ai/advanced/actions/api-immortal-only)
 - [API reference](https://docs.delphi.ai/advanced/actions/api-immortal-only)
@@ -155,18 +192,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 44.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 48.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 22.5 |
-| Contract governance | 4.5 |
-| Operational transparency | 42.1 |
+| Contract quality | 23.0 |
+| Contract governance | 18.2 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 58.9 |
-| Access clarity | 69.7 |
+| Access clarity | 83.0 |
 
-**Agent readiness 27.3** — agent-aware
+**Agent readiness 31.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -176,10 +213,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -191,8 +228,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.7** — AI & Biometrics
+**Regulatory alignment 17.3** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/delphi/](https://apis.io/providers/delphi/).
 
